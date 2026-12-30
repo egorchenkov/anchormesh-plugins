@@ -1,0 +1,6 @@
+{
+  "name": "unit-watch",
+  "namespace": "unit_watch",
+  "about": "Check the active state of selected systemd services and timers.",
+  "render": "render.py"
+}

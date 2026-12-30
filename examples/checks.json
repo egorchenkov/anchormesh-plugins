@@ -1,0 +1,13 @@
+{
+  "plugins": ["dns-check", "backup-age", "unit-watch"],
+  "dns_check": {
+    "portal": {"host": "portal.example.org", "expected": ["192.0.2.42"]}
+  },
+  "backup_age": {
+    "daily": {"max_hours": 30}
+  },
+  "unit_watch": {
+    "web": "example-web.service",
+    "schedule": "example-backup.timer"
+  }
+}

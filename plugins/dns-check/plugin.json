@@ -1,0 +1,6 @@
+{
+  "name": "dns-check",
+  "namespace": "dns_check",
+  "about": "Compare the addresses returned by the host resolver with expected addresses.",
+  "render": "render.py"
+}

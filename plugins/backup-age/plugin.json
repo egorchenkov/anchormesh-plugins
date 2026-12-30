@@ -1,0 +1,6 @@
+{
+  "name": "backup-age",
+  "namespace": "backup_age",
+  "about": "Check how recently a backup job updated its success marker.",
+  "render": "render.py"
+}
